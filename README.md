@@ -18,16 +18,16 @@
   </a>
 </p>
 
-### 📊 Stats for Nerds 
+### 📊 Stats for Nerds
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=sayhitosandy&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" /> </p>
 <p align="center">
-  <a href="[Top Langs](https://github.com/sayhitosandy/github-readme-stats)">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sayhitosandy&theme=transparent&layout=compact" />
+  <a href="https://github.com/sayhitosandy/github-readme-stats">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sayhitosandy&theme=transparent&layout=compact" />
   </a>
   <br>
-  <a href="[Github stats](https://github.com/sayhitosandy/github-readme-stats)">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=sayhitosandy&theme=ambient_gradient&show_icons=true&count_private=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage" />
+  <a href="https://github.com/sayhitosandy/github-readme-stats">
+    <img src="https://github-stats-extended.vercel.app/api?username=sayhitosandy&theme=ambient_gradient&show_icons=true&count_private=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage" />
   </a>
 </p>
-<!-- [![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sayhitosandy&layout=compact)](https://github.com/sayhitosandy/github-readme-stats) -->
-<!-- ![Github stats](https://github-readme-stats-sigma-five.vercel.app/api?username=sayhitosandy&theme=transparent&show_icons=true&count_private=true) -->
+<!-- [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=sayhitosandy&layout=compact)](https://github.com/sayhitosandy/github-readme-stats) -->
+<!-- ![Github stats](https://github-stats-extended.vercel.app/api?username=sayhitosandy&theme=transparent&show_icons=true&count_private=true) -->
